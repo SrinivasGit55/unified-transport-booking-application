@@ -168,3 +168,4 @@ The included tests focus on validation and service behavior. Database integratio
 ## Current scope
 
 This is a training baseline, not a production ticketing platform. It does not yet implement authentication, payment processing, seat inventory locking, refunds, or real operator schedules.
+
