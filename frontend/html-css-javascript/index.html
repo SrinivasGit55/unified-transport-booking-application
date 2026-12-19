@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unified Transport Booking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">UNIFIED TRANSPORT</p>
+      <h1>Book your journey</h1>
+      <p>Choose bus or train and submit a booking request.</p>
+    </header>
+    <section class="card">
+      <form id="booking-form">
+        <label>Transport
+          <select id="service"><option value="bus">Bus</option><option value="train">Train</option></select>
+        </label>
+        <label>Customer name <input id="customerName" required maxlength="120"></label>
+        <div class="row">
+          <label>From <input id="source" required></label>
+          <label>To <input id="destination" required></label>
+        </div>
+        <div class="row">
+          <label>Journey date <input id="journeyDate" type="date" required></label>
+          <label>Seats <input id="seats" type="number" min="1" max="6" value="1" required></label>
+        </div>
+        <button type="submit">Book journey</button>
+      </form>
+      <pre id="result" aria-live="polite">Your booking result will appear here.</pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
